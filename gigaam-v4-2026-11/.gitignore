@@ -1,0 +1,5 @@
+# скрипты stream_capacity/run_full.py и run_stream.py пишут расшифровки в out/: не коммитить
+out/
+*.wav
+*.mp3
+*.m4a
